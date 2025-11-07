@@ -1,6 +1,6 @@
 # Frontend Authentication Dashboard Web App
 
-## 📝 Overview
+#Overview
 
 This project was built as part of the **Frontend Developer Intern Assignment**. It demonstrates a **full-stack web application** with secure user authentication, protected dashboard routes, and CRUD operations on a sample entity.
 
@@ -13,7 +13,7 @@ The main goal is to showcase:
 
 ---
 
-## 🚀 Tech Stack
+#Tech Stack
 
 | Layer          | Technology        |
 | -------------- | ----------------- |
@@ -25,15 +25,15 @@ The main goal is to showcase:
 
 ---
 
-## ✨ Features
+#Features
 
-### Authentication
+#Authentication
 
 * User Signup & Login with JWT-based session
 * Logout functionality
 * Protected dashboard routes
 
-### Dashboard
+#Dashboard
 
 * Display user profile fetched from backend
 * CRUD operations on a sample entity (Tasks / Notes / Posts)
@@ -48,7 +48,7 @@ The main goal is to showcase:
 
 ---
 
-## 📂 Project Structure
+#Project Structure
 
 ```
 project/
@@ -68,16 +68,16 @@ project/
 
 ---
 
-## ⚙️ Setup & Run Locally
+#Setup & Run Locally
 
-### 1️⃣ Clone the Repository
+#Clone the Repository
 
 ```bash
 git clone https://github.com/your-username/your-repo.git
 cd your-repo
 ```
 
-### 2️⃣ Setup Frontend
+#Setup Frontend
 
 ```bash
 cd client
@@ -85,7 +85,7 @@ npm install
 npm start
 ```
 
-### 3️⃣ Setup Backend
+#Setup Backend
 
 ```bash
 cd server
@@ -93,7 +93,7 @@ npm install
 npm run dev
 ```
 
-### 4️⃣ Environment Variables
+#Environment Variables
 
 Create a `.env` file inside `server/` folder:
 
@@ -105,7 +105,7 @@ MONGO_URI=your-mongodb-connection-string
 
 ---
 
-## 🧪 API Endpoints / Postman
+#API Endpoints / Postman
 
 * **POST /api/auth/signup** → Register a new user
 * **POST /api/auth/login** → Login user & get JWT
@@ -117,7 +117,7 @@ MONGO_URI=your-mongodb-connection-string
 
 ---
 
-## 📦 Scalability & Production Notes
+#Scalability & Production Notes
 
 * Modular folder structure for easy scaling
 * Separation of frontend & backend code
@@ -126,7 +126,7 @@ MONGO_URI=your-mongodb-connection-string
 
 ---
 
-## 🎨 UI/UX Highlights
+#UI/UX Highlights
 
 * Fully responsive design
 * Clean, intuitive dashboard interface
